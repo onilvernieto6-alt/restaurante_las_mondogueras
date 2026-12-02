@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Las Mondongueras</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Lilita One para los títulos y Nunito para el texto; necesitan internet, si no hay se usan letras del computador -->
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="estilos.css">
+
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- barra fija de abajo: subir, menú, ubicación e Instagram -->
+  <aside class="redes">
+    <a href="#inicio" aria-label="Subir al inicio" title="Subir">&uarr;</a>
+    <a href="#menu" aria-label="Ir al menú" title="Menú">🍴</a>
+    <a href="#visitanos" aria-label="Ubicación" title="Cómo llegar">
+      <!-- los iconos de ubicación e Instagram son SVG; los números son las coordenadas del dibujo, no los toco -->
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path>
+        <circle cx="12" cy="10" r="2.5"></circle>
+      </svg>
+    </a>
+    <a href="https://www.instagram.com/lasmondongueras" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+        <circle cx="12" cy="12" r="4"></circle>
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle>
+      </svg>
+    </a>
+  </aside>
+
+  <!-- encabezado: logo a la izquierda y menú a la derecha -->
+  <header>
+    <div class="barra-encabezado">
+
+      <a href="#inicio"><img class="logotipo" src="img/logo.jpeg" alt="Logo de Las Mondongueras"></a>
+
+      <nav>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="#manual">Manual</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="#visitanos">Visítanos</a></li>
+          <li><a href="#horario">Horario</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- inicio -->
+    <section class="inicio" id="inicio">
+      <div class="contenedor">
+        <div class="texto">
+          <h1>Restaurant Las Mondongueras</h1>
+
+          <p class="eslogan"><b>Sazón</b> <b>criolla.</b> <b>Domingo</b> <b>siempre.</b></p>
+          <a class="boton" href="#menu">Ver el menú</a>
+          <a class="boton boton-borde" href="historia.html">Nuestra historia</a>
+        </div>
+
+        <!-- carrusel: para agregar una foto copio un <figure class="slide"> completo; la primera lleva la clase activa -->
+        <div class="vitrina">
+
+          <div class="sello">Sazón<br>casera</div>
+          <div class="carrusel" id="carrusel">
+          <figure class="slide activa">
+            <img src="img/carrusel-pabellon.jpg" alt="Pabellón criollo con tajada y huevo frito">
+            <figcaption><h3>Pabellón criollo</h3><p>Carne mechada, caraotas, arroz, tajada y huevo.</p></figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="img/carrusel-arepas.jpg" alt="Arepas asándose en la parrilla de leña">
+            <figcaption><h3>Arepas a la leña</h3><p>Hechas al momento, calenticas y doraditas.</p></figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="img/mondongo.jpg" alt="Mondongo de res">
+            <figcaption><h3>Mondongo de res</h3><p>El plato que nos dio el nombre.</p></figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="img/mechada.jpg" alt="Carne mechada con acompañantes">
+            <figcaption><h3>Mechada</h3><p>Con caraotas, queso y crema.</p></figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="img/asadura-chivo.jpg" alt="Asadura de chivo">
+            <figcaption><h3>Asadura de chivo</h3><p>Sabor de pueblo en cada plato.</p></figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="img/SopaDeRes.jpg" alt="Sopa de res">
+            <figcaption><h3>Sopa de res</h3><p>Para los domingos en familia.</p></figcaption>
+          </figure>
+
+          <button class="flecha izq" id="flechaIzq" aria-label="Foto anterior">&#10094;</button>
+          <button class="flecha der" id="flechaDer" aria-label="Foto siguiente">&#10095;</button>
+          <div class="puntos" id="puntos"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- horario -->
+    <section id="horario">
+      <div class="barra-horario">
+        <span>🕒</span>
+        <p><strong>Horario:</strong> Miércoles a Domingo de 7:00 AM a 5:00 PM · Lunes y Martes cerrado</p>
+      </div>
+    </section>
+
+    <!-- menú: para cambiar un precio edito el número dentro de .precio; para agregar un plato copio un <li> completo -->
+    <section class="menu" id="menu">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">Nuestro Menú</h2>
+        <p class="subtitulo">Comida hecha con sabor</p>
+
+        <div class="columnas">
+
+          <article class="categoria aparece">
+            <h3>Platos</h3>
+            <ul>
+              <li>
+                <div><h4>Mondongo de res</h4></div>
+                <img src="img/mondongo.jpg" alt="Plato de mondongo">
+                <span class="precio">$0.00</span>
+              </li>
+              <li>
+                <div><h4>Sopa de res</h4></div>
+                <img src="img/SopaDeRes.jpg" alt="Sopa de res">
+                <span class="precio">$0.00</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Mechada</h4>
+                  <p>Acompañada de caraotas, queso y crema.</p>
+                </div>
+                <img src="img/mechada.jpg" alt="Plato de mechada">
+                <span class="precio">$0.00</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Asadura de chivo</h4>
+                  <p>Acompañada de caraotas, queso y crema.</p>
+                </div>
+                <img src="img/asadura-chivo.jpg" alt="Plato de asadura de chivo">
+                <span class="precio">$0.00</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Pabellón</h4>
+                  <p>Carne mechada, caraotas, queso, arroz, tajadas y huevo.</p>
+                </div>
+                <img src="img/pabellon.jpg" alt="Plato de pabellón">
+                <span class="precio">$0.00</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Marrano</h4>
+                  <p>Acompañado de caraotas, queso y crema.</p>
+                </div>
+                <img src="img/marrano.jpg" alt="Plato de marrano">
+                <span class="precio">$0.00</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="categoria aparece">
+            <h3>Arepas y servicios</h3>
+            <ul>
+              <li>
+                <div>
+                  <h4>Arepón</h4>
+                  <p>Arepa grande amasada con queso.</p>
+                </div>
+                <img src="img/arepon.jpg" alt="Arepón">
+                <span class="precio">$0.00</span>
+              </li>
+              <li>
+                <div><h4>Arepa pequeña</h4></div>
+                <img src="img/arepa-pequena.jpg" alt="Arepa pequeña">
+                <span class="precio">$0.00</span>
+              </li>
+              <li>
+                <div><h4>Servicio de tajadas</h4></div>
+                <img src="img/tajadas.jpg" alt="Servicio de tajadas">
+                <span class="precio">$0.00</span>
+              </li>
+              <li>
+                <div><h4>Servicio de papas fritas</h4></div>
+                <img src="img/papas-fritas.jpg" alt="Servicio de papas fritas">
+                <span class="precio">$0.00</span>
+              </li>
+              <li>
+                <div><h4>Servicio de crema</h4></div>
+                <img src="img/crema.jpg" alt="Servicio de crema">
+                <span class="precio">$0.00</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="categoria aparece">
+            <h3>Bebidas</h3>
+            <ul>
+              <li><div><h4>Jugo de parchita</h4></div><span class="precio">$0.00</span></li>
+              <li><div><h4>Papelón con limón</h4></div><span class="precio">$0.00</span></li>
+              <li><div><h4>Refresco pequeño</h4></div><span class="precio">$0.00</span></li>
+              <li><div><h4>Refresco de 1 litro</h4></div><span class="precio">$0.00</span></li>
+              <li><div><h4>Refresco de 1.25 litros</h4></div><span class="precio">$0.00</span></li>
+              <li><div><h4>Refresco de 1.5 litros</h4></div><span class="precio">$0.00</span></li>
+              <li><div><h4>Refresco de 2 litros</h4></div><span class="precio">$0.00</span></li>
+              <li><div><h4>Cerveza pequeña</h4></div><span class="precio">$0.00</span></li>
+              <li><div><h4>Cerveza tercio</h4></div><span class="precio">$0.00</span></li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- manual de usuario: para agregar un paso copio un <article class="paso"> -->
+    <section class="manual" id="manual">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">Manual de usuario</h2>
+        <p class="subtitulo">Cómo usar esta página en 6 pasos sencillos</p>
+
+        <div class="pasos">
+          <article class="paso aparece">
+            <span class="numero">1</span>
+            <h3>Accede al menú</h3>
+            <p>Toca <strong>Menú</strong> arriba o el botón <strong>Ver el menú</strong>. Verás los platos, las arepas y las bebidas con su precio.</p>
+          </article>
+
+          <article class="paso aparece">
+            <span class="numero">2</span>
+            <h3>Galería de fotos</h3>
+            <p>En el computador, pasa el mouse sobre la foto de un plato y se agranda. En el celular, tócala.</p>
+          </article>
+
+          <article class="paso aparece">
+            <span class="numero">3</span>
+            <h3>Revisa el horario</h3>
+            <p>La barra naranja te dice cuándo estamos abiertos: de miércoles a domingo. Lunes y martes cerramos.</p>
+          </article>
+
+          <article class="paso aparece">
+            <span class="numero">4</span>
+            <h3>Cómo llegar</h3>
+            <p>Toca <strong>Visítanos</strong> o el icono del pin de la barra de abajo para ver el mapa del restaurante.</p>
+          </article>
+
+          <article class="paso aparece">
+            <span class="numero">5</span>
+            <h3>Síguenos</h3>
+            <p>Toca el icono de Instagram de la barra de abajo para ver nuestras publicaciones y escribirnos.</p>
+          </article>
+
+          <article class="paso aparece">
+            <span class="numero">6</span>
+            <h3>Lista</h3>
+            <p>Al final de la página toca el botón <strong>☰ Explora</strong> para ir rápido a cualquier parte.</p>
+          </article>
+        </div>
+
+        <p class="nota-manual">Esta página es solo informativa: por ahora no se hacen pedidos ni pagos en línea. ¡Te esperamos en el restaurante!</p>
+      </div>
+    </section>
+
+    <!-- contacto -->
+    <section id="contacto" class="aparece">
+      <h2>Síguenos</h2>
+      <p>Búscanos en Instagram:
+        <a href="https://www.instagram.com/lasmondongueras" target="_blank" rel="noopener">@lasmondongueras</a>
+      </p>
+    </section>
+
+    <!-- mapa de Google Maps -->
+    <section id="visitanos" class="aparece">
+      <h2 class="titulo-seccion">Visítanos</h2>
+      <div class="caja-mapa">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3734.2525351780396!2d-69.39175802520563!3d10.046677490061063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e876519d2c77237%3A0x7d06d89ca7ff792c!2sLas%20Mondonguera!5e1!3m2!1ses!2sve!4v1794933116043!5m2!1ses!2sve"
+          title="Ubicación de Las Mondongueras" allowfullscreen loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- footer con el menú sándwich, que abre y cierra script.js -->
+  <footer class="pie">
+
+    <div class="pie-contenido">
+
+      <div class="pie-columna pie-marca">
+        <img class="pie-logo" src="img/logo.jpeg" alt="Logo de Las Mondongueras">
+        <p class="pie-frase">Sazón criolla. Domingo siempre.</p>
+      </div>
+
+      <div class="pie-columna">
+        <button class="boton-sandwich" id="botonSandwich" aria-expanded="false" aria-controls="menuPie">
+          <span class="rayas"></span>
+          Explora
+        </button>
+
+        <ul class="pie-enlaces" id="menuPie">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="#manual">Manual</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="#visitanos">Visítanos</a></li>
+          <li><a href="#horario">Horario</a></li>
+        </ul>
+      </div>
+
+      <div class="pie-columna">
+        <p class="pie-titulo">Te esperamos</p>
+        <p class="pie-dato">🕒 Miércoles a Domingo<br>7:00 AM a 5:00 PM</p>
+        <p class="pie-dato">Lunes y Martes cerrado</p>
+        <p class="pie-dato">📍 Barquisimeto, Lara</p>
+        <a class="pie-boton" href="https://www.instagram.com/lasmondongueras" target="_blank" rel="noopener">@lasmondongueras</a>
+      </div>
+
+    </div>
+
+    <div class="pie-final">
+      <p>&copy; 2026 Restaurant Las Mondongueras · El mejor lugar para comer.</p>
+    </div>
+
+  </footer>
+
+</body>
+</html>

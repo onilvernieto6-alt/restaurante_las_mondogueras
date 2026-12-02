@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestra historia · Las Mondongueras</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="estilos.css">
+
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- barra fija, igual que en index.html -->
+  <aside class="redes">
+    <a href="index.html#inicio" aria-label="Subir al inicio" title="Subir">&uarr;</a>
+    <a href="index.html#menu" aria-label="Ir al menú" title="Menú">🍴</a>
+    <a href="index.html#visitanos" aria-label="Ubicación" title="Cómo llegar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path>
+        <circle cx="12" cy="10" r="2.5"></circle>
+      </svg>
+    </a>
+    <a href="https://www.instagram.com/lasmondongueras" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+        <circle cx="12" cy="12" r="4"></circle>
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle>
+      </svg>
+    </a>
+  </aside>
+
+  <!-- encabezado, igual que en index.html -->
+  <header>
+    <div class="barra-encabezado">
+
+      <a href="index.html#inicio"><img class="logotipo" src="img/logo.jpeg" alt="Logo de Las Mondongueras"></a>
+
+      <nav>
+        <ul>
+          <li><a href="index.html#inicio">Inicio</a></li>
+          <li><a href="index.html#menu">Menú</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="index.html#manual">Manual</a></li>
+          <li><a href="index.html#contacto">Contacto</a></li>
+          <li><a href="index.html#visitanos">Visítanos</a></li>
+          <li><a href="index.html#horario">Horario</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- portada de la historia -->
+    <section class="hist-portada">
+      <p class="etiqueta">Desde 2012</p>
+      <h1>Nuestra historia</h1>
+      <div class="adorno"><span></span><i>❖</i><span></span></div>
+      <p class="hist-lema">Sazón casera barquisimetana, hecha en familia.</p>
+    </section>
+
+    <section class="hist-bloque aparece">
+      <div class="contenedor hist-doble">
+        <figure class="hist-foto">
+          <img src="img/duena.jpg" alt="La fundadora de Las Mondongueras sosteniendo una arepa">
+        </figure>
+        <div class="hist-texto">
+          <h2>Así empezó todo</h2>
+          <p>Desde muy joven, la fundadora aprendió a preparar los platos típicos de nuestra gastronomía en el seno de su familia. Esa pasión por la cocina tradicional fue creciendo poco a poco hasta convertirse en un sueño propio.</p>
+          <p>En 2012 ese sueño se hizo realidad: nació Las Mondongueras, un lugar para ofrecer la sazón casera barquisimetana a todo el que llegara con hambre y ganas de comer rico.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="hist-bloque aparece">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">Nuestro camino</h2>
+        <!-- línea de tiempo -->
+        <div class="linea-tiempo">
+
+          <div class="momento">
+            <span class="anio">2012</span>
+            <p>Abre sus puertas el restaurante, con el mondongo y los platos criollos como protagonistas.</p>
+          </div>
+
+          <div class="momento">
+            <span class="anio">Con los años</span>
+            <p>El local se fue arreglando y ampliando poco a poco, pasando de un espacio pequeño a uno con más capacidad para atender a los comensales. El boca a boca hizo el resto.</p>
+          </div>
+
+          <div class="momento">
+            <span class="anio">Hoy</span>
+            <p>Un equipo familiar de 9 personas se encarga de todo: desde conseguir los insumos frescos hasta servir el plato en la mesa.</p>
+          </div>
+
+          <div class="momento">
+            <span class="anio">Mañana</span>
+            <p>Con esta página y nuestro Instagram, queremos que más gente conozca nuestra cocina y nos visite.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="hist-bloque aparece">
+      <!-- hist-invertido pone la foto del otro lado -->
+      <div class="contenedor hist-doble hist-invertido">
+        <figure class="hist-foto">
+          <img src="img/mondongo.jpg" alt="Plato de mondongo de res">
+        </figure>
+        <div class="hist-texto">
+          <h2>El sabor de la casa</h2>
+          <p>El mondongo de res es nuestro plato especial, pero los clientes también piden mucho las sopas, la asadura y el marrano.</p>
+          <p>Para mantener la calidad trabajamos con proveedores fijos, y cada plato se prepara con la misma sazón casera de siempre.</p>
+          <a class="boton" href="index.html#menu">Ver el menú</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="hist-bloque aparece">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">Lo que más valoramos</h2>
+        <p class="subtitulo">Los valores de nuestra familia</p>
+        <!-- valores -->
+        <div class="valores">
+          <article class="valor"><span>🔥</span><h3>Constancia</h3><p>Trabajar cada día con el mismo empeño.</p></article>
+          <article class="valor"><span>🤝</span><h3>Honestidad</h3><p>Ser claros y justos con nuestros clientes.</p></article>
+          <article class="valor"><span>✔️</span><h3>Responsabilidad</h3><p>Cumplir con lo que prometemos.</p></article>
+          <article class="valor"><span>❤️</span><h3>Devoción</h3><p>Poner cariño en todo lo que cocinamos.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="hist-final aparece">
+      <h2>¡Ven a ser parte de nuestra historia!</h2>
+      <p>Te esperamos de miércoles a domingo, de 7:00 AM a 5:00 PM.</p>
+      <a class="boton" href="index.html#visitanos">Cómo llegar</a>
+      <a class="boton boton-borde" href="index.html">Volver al inicio</a>
+    </section>
+
+  </main>
+
+  <!-- footer, igual que en index.html: si lo cambio allá lo cambio aquí -->
+  <footer class="pie">
+
+    <div class="pie-contenido">
+
+      <div class="pie-columna pie-marca">
+        <img class="pie-logo" src="img/logo.jpeg" alt="Logo de Las Mondongueras">
+        <p class="pie-frase">Sazón criolla. Domingo siempre.</p>
+      </div>
+
+      <div class="pie-columna">
+        <button class="boton-sandwich" id="botonSandwich" aria-expanded="false" aria-controls="menuPie">
+          <span class="rayas"></span>
+          Explora
+        </button>
+
+        <ul class="pie-enlaces" id="menuPie">
+          <li><a href="index.html#inicio">Inicio</a></li>
+          <li><a href="index.html#menu">Menú</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="index.html#manual">Manual</a></li>
+          <li><a href="index.html#contacto">Contacto</a></li>
+          <li><a href="index.html#visitanos">Visítanos</a></li>
+          <li><a href="index.html#horario">Horario</a></li>
+        </ul>
+      </div>
+
+      <div class="pie-columna">
+        <p class="pie-titulo">Te esperamos</p>
+        <p class="pie-dato">🕒 Miércoles a Domingo<br>7:00 AM a 5:00 PM</p>
+        <p class="pie-dato">Lunes y Martes cerrado</p>
+        <p class="pie-dato">📍 Barquisimeto, Lara</p>
+        <a class="pie-boton" href="https://www.instagram.com/lasmondongueras" target="_blank" rel="noopener">@lasmondongueras</a>
+      </div>
+
+    </div>
+
+    <div class="pie-final">
+      <p>&copy; 2026 Restaurant Las Mondongueras · El mejor lugar para comer.</p>
+    </div>
+
+  </footer>
+
+</body>
+</html>
